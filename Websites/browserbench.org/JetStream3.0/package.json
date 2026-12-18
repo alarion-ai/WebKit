@@ -41,7 +41,7 @@
         "command-line-usage": "^6.1.3",
         "es-main": "^1.3.0",
         "eslint": "^8.38.0",
-        "glob": "^11.0.3",
+        "glob": "^14.0.6",
         "jsvu": "^2.5.1",
         "local-web-server": "^5.4.0",
         "prettier": "^2.8.8",
