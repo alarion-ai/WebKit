@@ -12,7 +12,7 @@
     "babel-loader": "^10.0.0",
     "buffer": "^6.0.3",
     "d3": "^7.9.0",
-    "jsdom": "^26.1.0",
+    "jsdom": "^31.3.0",
     "license-webpack-plugin": "^4.0.2",
     "os-browserify": "^0.3.0",
     "path-browserify": "^1.0.1",
